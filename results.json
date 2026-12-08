@@ -1,0 +1,262 @@
+{
+  "model": "CohereLabs/cohere-transcribe-2.0-nano",
+  "load_seconds": 4.6,
+  "source": "LibriSpeech test-clean tar from openslr.org/resources/12",
+  "clips": [
+    {
+      "id": 0,
+      "seconds": 5.7,
+      "infer_seconds": 0.97,
+      "rtfx": 5.88,
+      "wer": 0.0,
+      "ref": "ALL ABOUT HIM WAS A TUMULT OF BRIGHT AND BROKEN COLOR SCATTERED IN BROAD SPLASHES",
+      "hyp": "All about him was a tumult of bright and broken color, scattered in broad splashes."
+    },
+    {
+      "id": 1,
+      "seconds": 16.57,
+      "infer_seconds": 1.51,
+      "rtfx": 10.97,
+      "wer": 0.0732,
+      "ref": "THE MERGANSER HAD A CRESTED HEAD OF IRIDESCENT GREEN BLACK A BROAD COLLAR OF LUSTROUS WHITE BLACK BACK BLACK AND WHITE WINGS WHITE BELLY SIDES FINELY PENCILLED IN BLACK AND WHITE AND A BREAST OF RICH CHESTNUT RED STREAKED WITH BLACK",
+      "hyp": "The merganser had a crested head of iridescent green-black, a broad collar of lustrous white, black back, black and white wings, white belly, sides finely penciled in black and white, and a breast of rich chestnut red streaked with black."
+    },
+    {
+      "id": 2,
+      "seconds": 7.51,
+      "infer_seconds": 0.72,
+      "rtfx": 10.43,
+      "wer": 0.2,
+      "ref": "HIS FEET WERE RED HIS LONG NARROW BEAK WITH ITS SAW TOOTHED EDGES AND SHARP HOOKED TIP WAS BRIGHT RED",
+      "hyp": "His feet were red. His long, narrow beak, with its saw-toothed edges and sharp-hooked tip, was bright red."
+    },
+    {
+      "id": 3,
+      "seconds": 7.6,
+      "infer_seconds": 0.82,
+      "rtfx": 9.27,
+      "wer": 0.0,
+      "ref": "BUT HERE HE WAS AT A TERRIBLE DISADVANTAGE AS COMPARED WITH THE OWLS HAWKS AND EAGLES HE HAD NO RENDING CLAWS",
+      "hyp": "But here he was at a terrible disadvantage as compared with the owls, hawks, and eagles. He had no rending claws."
+    },
+    {
+      "id": 4,
+      "seconds": 7.5,
+      "infer_seconds": 0.7,
+      "rtfx": 10.71,
+      "wer": 0.0,
+      "ref": "BUT SUDDENLY STRAIGHT AND SWIFT AS A DIVING CORMORANT HE SHOT DOWN INTO THE TORRENT AND DISAPPEARED BENEATH THE SURFACE",
+      "hyp": "But suddenly, straight and swift as a diving cormorant, he shot down into the torrent and disappeared beneath the surface."
+    },
+    {
+      "id": 5,
+      "seconds": 4.7,
+      "infer_seconds": 0.51,
+      "rtfx": 9.22,
+      "wer": 0.0,
+      "ref": "ONCE FAIRLY A WING HOWEVER HE WHEELED AND MADE BACK HURRIEDLY FOR HIS PERCH",
+      "hyp": "Once fairly a wing, however, he wheeled and made back hurriedly for his perch."
+    },
+    {
+      "id": 6,
+      "seconds": 4.29,
+      "infer_seconds": 0.46,
+      "rtfx": 9.33,
+      "wer": 0.0,
+      "ref": "IT MIGHT HAVE SEEMED THAT A TROUT OF THIS SIZE WAS A FAIRLY SUBSTANTIAL MEAL",
+      "hyp": "It might have seemed that a trout of this size was a fairly substantial meal."
+    },
+    {
+      "id": 7,
+      "seconds": 14.3,
+      "infer_seconds": 1.22,
+      "rtfx": 11.72,
+      "wer": 0.0,
+      "ref": "BUT SUCH WAS HIS KEENNESS THAT EVEN WHILE THE WIDE FLUKES OF HIS ENGORGED VICTIM WERE STILL STICKING OUT AT THE CORNERS OF HIS BEAK HIS FIERCE RED EYES WERE ONCE MORE PEERING DOWNWARD INTO THE TORRENT IN SEARCH OF FRESH PREY",
+      "hyp": "But such was his keenness that even while the wide flukes of his engorged victim were still sticking out at the corners of his beak, his fierce red eyes were once more peering downward into the torrent in search of fresh prey."
+    },
+    {
+      "id": 8,
+      "seconds": 3.28,
+      "infer_seconds": 0.39,
+      "rtfx": 8.41,
+      "wer": 0.0,
+      "ref": "IN DESPAIR HE HURLED HIMSELF DOWNWARD TOO SOON",
+      "hyp": "In despair, he hurled himself downward too soon."
+    },
+    {
+      "id": 9,
+      "seconds": 4.04,
+      "infer_seconds": 0.51,
+      "rtfx": 7.92,
+      "wer": 0.0833,
+      "ref": "THE GREAT HAWK FOLLOWED HURRIEDLY TO RETRIEVE HIS PREY FROM THE GROUND",
+      "hyp": "The great hawk fouled hurriedly to retrieve his prey from the ground."
+    },
+    {
+      "id": 10,
+      "seconds": 6.74,
+      "infer_seconds": 0.67,
+      "rtfx": 10.06,
+      "wer": 0.0,
+      "ref": "THE CAT GROWLED SOFTLY PICKED UP THE PRIZE IN HER JAWS AND TROTTED INTO THE BUSHES TO DEVOUR IT",
+      "hyp": "The cat growled softly, picked up the prize in her jaws, and trotted into the bushes to devour it."
+    },
+    {
+      "id": 11,
+      "seconds": 10.06,
+      "infer_seconds": 0.94,
+      "rtfx": 10.7,
+      "wer": 0.0,
+      "ref": "IN FACT HE HAD JUST FINISHED IT THE LAST OF THE TROUT'S TAIL HAD JUST VANISHED WITH A SPASM DOWN HIS STRAINED GULLET WHEN THE BAFFLED HAWK CAUGHT SIGHT OF HIM AND SWOOPED",
+      "hyp": "In fact, he had just finished it. The last of the trout's tail had just vanished with a spasm down his strained gullet when the baffled hawk caught sight of him and swooped."
+    },
+    {
+      "id": 12,
+      "seconds": 5.04,
+      "infer_seconds": 0.52,
+      "rtfx": 9.69,
+      "wer": 0.0,
+      "ref": "THE HAWK ALIGHTED ON THE DEAD BRANCH AND SAT UPRIGHT MOTIONLESS AS IF SURPRISED",
+      "hyp": "The hawk alighted on the dead branch and sat upright, motionless, as if surprised."
+    },
+    {
+      "id": 13,
+      "seconds": 15.0,
+      "infer_seconds": 1.29,
+      "rtfx": 11.63,
+      "wer": 0.0,
+      "ref": "LIKE HIS UNFORTUNATE LITTLE COUSIN THE TEAL HE TOO HAD FELT THE FEAR OF DEATH SMITTEN INTO HIS HEART AND WAS HEADING DESPERATELY FOR THE REFUGE OF SOME DARK OVERHANGING BANK DEEP FRINGED WITH WEEDS WHERE THE DREADFUL EYE OF THE HAWK SHOULD NOT DISCERN HIM",
+      "hyp": "Like his unfortunate little cousin, the teal, he too had felt the fear of death smitten into his heart, and was heading desperately for the refuge of some dark overhanging bank, deep fringed with weeds, where the dreadful eye of the hawk should not discern him."
+    },
+    {
+      "id": 14,
+      "seconds": 4.67,
+      "infer_seconds": 0.51,
+      "rtfx": 9.16,
+      "wer": 0.0,
+      "ref": "THE HAWK SAT UPON THE BRANCH AND WATCHED HIS QUARRY SWIMMING BENEATH THE SURFACE",
+      "hyp": "The hawk sat upon the branch and watched his quarry swimming beneath the surface."
+    },
+    {
+      "id": 15,
+      "seconds": 2.33,
+      "infer_seconds": 0.33,
+      "rtfx": 7.06,
+      "wer": 0.0,
+      "ref": "ALMOST INSTANTLY HE WAS FORCED TO THE TOP",
+      "hyp": "Almost instantly, he was forced to the top."
+    },
+    {
+      "id": 16,
+      "seconds": 3.92,
+      "infer_seconds": 0.49,
+      "rtfx": 8.0,
+      "wer": 0.0,
+      "ref": "STRAIGHTWAY THE HAWK GLIDED FROM HIS PERCH AND DARTED AFTER HIM",
+      "hyp": "Straightway the hawk glided from his perch and darted after him."
+    },
+    {
+      "id": 17,
+      "seconds": 3.66,
+      "infer_seconds": 0.43,
+      "rtfx": 8.51,
+      "wer": 0.0,
+      "ref": "BUT AT THIS POINT IN THE RAPIDS IT WAS IMPOSSIBLE FOR HIM TO STAY DOWN",
+      "hyp": "But at this point in the rapids, it was impossible for him to stay down."
+    },
+    {
+      "id": 18,
+      "seconds": 10.45,
+      "infer_seconds": 0.91,
+      "rtfx": 11.48,
+      "wer": 0.0,
+      "ref": "BUT THIS FREQUENTER OF THE HEIGHTS OF AIR FOR ALL HIS SAVAGE VALOR WAS TROUBLED AT THE LEAPING WAVES AND THE TOSSING FOAM OF THESE MAD RAPIDS HE DID NOT UNDERSTAND THEM",
+      "hyp": "But this frequenter of the heights of air, for all his savage valor, was troubled at the leaping waves and the tossing foam of these mad rapids. He did not understand them."
+    },
+    {
+      "id": 19,
+      "seconds": 5.81,
+      "infer_seconds": 0.75,
+      "rtfx": 7.75,
+      "wer": 0.1176,
+      "ref": "AS HE FLEW HIS DOWN REACHING CLUTCHING TALONS WERE NOT HALF A YARD ABOVE THE FUGITIVE'S HEAD",
+      "hyp": "As he flew, his down-reaching, clutching talons were not half a yard above the fugitive's head."
+    }
+  ],
+  "overall_wer_concat": 0.024,
+  "mean_per_clip_wer": 0.0237,
+  "total_audio_seconds": 143.2,
+  "total_infer_seconds": 14.7,
+  "overall_rtfx_cpu": 9.77,
+  "probe_word_timestamps": {
+    "clip": 0,
+    "clip_seconds": 5.7,
+    "transcript": "All about him was a tumult of bright and broken color, scattered in broad splashes.",
+    "words": 15,
+    "ref_word_count": 15,
+    "first_words": [
+      {
+        "text": "All",
+        "timestamp": [
+          0.26,
+          0.59
+        ]
+      },
+      {
+        "text": "about",
+        "timestamp": [
+          0.59,
+          0.93
+        ]
+      },
+      {
+        "text": "him",
+        "timestamp": [
+          0.93,
+          1.09
+        ]
+      },
+      {
+        "text": "was",
+        "timestamp": [
+          1.09,
+          1.25
+        ]
+      },
+      {
+        "text": "a",
+        "timestamp": [
+          1.25,
+          1.31
+        ]
+      },
+      {
+        "text": "tumult",
+        "timestamp": [
+          1.31,
+          1.83
+        ]
+      }
+    ],
+    "last_word": {
+      "text": "splashes.",
+      "timestamp": [
+        4.82,
+        5.47
+      ]
+    },
+    "monotonic_within_50ms": true,
+    "all_timestamps_within_audio": true,
+    "unaligned_words": []
+  },
+  "probe_clean_verbatim": {
+    "verbatim": "Yesterday it was, uh, 35 degrees in Barcelona, but today the temperature will go go down to minus, uh, 20 degrees.",
+    "clean": "Yesterday it was 35 degrees in Barcelona, but today the temperature will go down to minus 20 degrees."
+  },
+  "probe_lang_detect": {
+    "hyp": "Esto parece tener sentido, ya que en la Tierra no se percibe su movimiento, \u00bfcierto?"
+  },
+  "overall_wer_hyphen_split": 0.0048,
+  "wer_hyphen_split_errors": "2 errors / 417 words (pencilled->penciled, followed->fouled); all other strict-normalizer errors are hyphenation artifacts"
+}

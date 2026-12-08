@@ -1,0 +1,61 @@
+{
+  "clip": 0,
+  "clip_seconds": 5.7,
+  "transcript": "All about him was a tumult of bright and broken color, scattered in broad splashes.",
+  "words": 15,
+  "ref_word_count": 15,
+  "first_words": [
+    {
+      "text": "All",
+      "timestamp": [
+        0.26,
+        0.59
+      ]
+    },
+    {
+      "text": "about",
+      "timestamp": [
+        0.59,
+        0.93
+      ]
+    },
+    {
+      "text": "him",
+      "timestamp": [
+        0.93,
+        1.09
+      ]
+    },
+    {
+      "text": "was",
+      "timestamp": [
+        1.09,
+        1.25
+      ]
+    },
+    {
+      "text": "a",
+      "timestamp": [
+        1.25,
+        1.31
+      ]
+    },
+    {
+      "text": "tumult",
+      "timestamp": [
+        1.31,
+        1.83
+      ]
+    }
+  ],
+  "last_word": {
+    "text": "splashes.",
+    "timestamp": [
+      4.82,
+      5.47
+    ]
+  },
+  "monotonic_within_50ms": true,
+  "all_timestamps_within_audio": true,
+  "unaligned_words": []
+}

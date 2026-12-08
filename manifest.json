@@ -1,0 +1,145 @@
+{
+  "source": "LibriSpeech test-clean tar from openslr.org/resources/12",
+  "clips": [
+    {
+      "id": 0,
+      "file": "/work/data/clip_00.wav",
+      "ref": "ALL ABOUT HIM WAS A TUMULT OF BRIGHT AND BROKEN COLOR SCATTERED IN BROAD SPLASHES",
+      "sr": 16000,
+      "seconds": 5.7
+    },
+    {
+      "id": 1,
+      "file": "/work/data/clip_01.wav",
+      "ref": "THE MERGANSER HAD A CRESTED HEAD OF IRIDESCENT GREEN BLACK A BROAD COLLAR OF LUSTROUS WHITE BLACK BACK BLACK AND WHITE WINGS WHITE BELLY SIDES FINELY PENCILLED IN BLACK AND WHITE AND A BREAST OF RICH CHESTNUT RED STREAKED WITH BLACK",
+      "sr": 16000,
+      "seconds": 16.57
+    },
+    {
+      "id": 2,
+      "file": "/work/data/clip_02.wav",
+      "ref": "HIS FEET WERE RED HIS LONG NARROW BEAK WITH ITS SAW TOOTHED EDGES AND SHARP HOOKED TIP WAS BRIGHT RED",
+      "sr": 16000,
+      "seconds": 7.51
+    },
+    {
+      "id": 3,
+      "file": "/work/data/clip_03.wav",
+      "ref": "BUT HERE HE WAS AT A TERRIBLE DISADVANTAGE AS COMPARED WITH THE OWLS HAWKS AND EAGLES HE HAD NO RENDING CLAWS",
+      "sr": 16000,
+      "seconds": 7.6
+    },
+    {
+      "id": 4,
+      "file": "/work/data/clip_04.wav",
+      "ref": "BUT SUDDENLY STRAIGHT AND SWIFT AS A DIVING CORMORANT HE SHOT DOWN INTO THE TORRENT AND DISAPPEARED BENEATH THE SURFACE",
+      "sr": 16000,
+      "seconds": 7.5
+    },
+    {
+      "id": 5,
+      "file": "/work/data/clip_05.wav",
+      "ref": "ONCE FAIRLY A WING HOWEVER HE WHEELED AND MADE BACK HURRIEDLY FOR HIS PERCH",
+      "sr": 16000,
+      "seconds": 4.7
+    },
+    {
+      "id": 6,
+      "file": "/work/data/clip_06.wav",
+      "ref": "IT MIGHT HAVE SEEMED THAT A TROUT OF THIS SIZE WAS A FAIRLY SUBSTANTIAL MEAL",
+      "sr": 16000,
+      "seconds": 4.29
+    },
+    {
+      "id": 7,
+      "file": "/work/data/clip_07.wav",
+      "ref": "BUT SUCH WAS HIS KEENNESS THAT EVEN WHILE THE WIDE FLUKES OF HIS ENGORGED VICTIM WERE STILL STICKING OUT AT THE CORNERS OF HIS BEAK HIS FIERCE RED EYES WERE ONCE MORE PEERING DOWNWARD INTO THE TORRENT IN SEARCH OF FRESH PREY",
+      "sr": 16000,
+      "seconds": 14.3
+    },
+    {
+      "id": 8,
+      "file": "/work/data/clip_08.wav",
+      "ref": "IN DESPAIR HE HURLED HIMSELF DOWNWARD TOO SOON",
+      "sr": 16000,
+      "seconds": 3.28
+    },
+    {
+      "id": 9,
+      "file": "/work/data/clip_09.wav",
+      "ref": "THE GREAT HAWK FOLLOWED HURRIEDLY TO RETRIEVE HIS PREY FROM THE GROUND",
+      "sr": 16000,
+      "seconds": 4.04
+    },
+    {
+      "id": 10,
+      "file": "/work/data/clip_10.wav",
+      "ref": "THE CAT GROWLED SOFTLY PICKED UP THE PRIZE IN HER JAWS AND TROTTED INTO THE BUSHES TO DEVOUR IT",
+      "sr": 16000,
+      "seconds": 6.74
+    },
+    {
+      "id": 11,
+      "file": "/work/data/clip_11.wav",
+      "ref": "IN FACT HE HAD JUST FINISHED IT THE LAST OF THE TROUT'S TAIL HAD JUST VANISHED WITH A SPASM DOWN HIS STRAINED GULLET WHEN THE BAFFLED HAWK CAUGHT SIGHT OF HIM AND SWOOPED",
+      "sr": 16000,
+      "seconds": 10.06
+    },
+    {
+      "id": 12,
+      "file": "/work/data/clip_12.wav",
+      "ref": "THE HAWK ALIGHTED ON THE DEAD BRANCH AND SAT UPRIGHT MOTIONLESS AS IF SURPRISED",
+      "sr": 16000,
+      "seconds": 5.04
+    },
+    {
+      "id": 13,
+      "file": "/work/data/clip_13.wav",
+      "ref": "LIKE HIS UNFORTUNATE LITTLE COUSIN THE TEAL HE TOO HAD FELT THE FEAR OF DEATH SMITTEN INTO HIS HEART AND WAS HEADING DESPERATELY FOR THE REFUGE OF SOME DARK OVERHANGING BANK DEEP FRINGED WITH WEEDS WHERE THE DREADFUL EYE OF THE HAWK SHOULD NOT DISCERN HIM",
+      "sr": 16000,
+      "seconds": 15.0
+    },
+    {
+      "id": 14,
+      "file": "/work/data/clip_14.wav",
+      "ref": "THE HAWK SAT UPON THE BRANCH AND WATCHED HIS QUARRY SWIMMING BENEATH THE SURFACE",
+      "sr": 16000,
+      "seconds": 4.67
+    },
+    {
+      "id": 15,
+      "file": "/work/data/clip_15.wav",
+      "ref": "ALMOST INSTANTLY HE WAS FORCED TO THE TOP",
+      "sr": 16000,
+      "seconds": 2.33
+    },
+    {
+      "id": 16,
+      "file": "/work/data/clip_16.wav",
+      "ref": "STRAIGHTWAY THE HAWK GLIDED FROM HIS PERCH AND DARTED AFTER HIM",
+      "sr": 16000,
+      "seconds": 3.92
+    },
+    {
+      "id": 17,
+      "file": "/work/data/clip_17.wav",
+      "ref": "BUT AT THIS POINT IN THE RAPIDS IT WAS IMPOSSIBLE FOR HIM TO STAY DOWN",
+      "sr": 16000,
+      "seconds": 3.66
+    },
+    {
+      "id": 18,
+      "file": "/work/data/clip_18.wav",
+      "ref": "BUT THIS FREQUENTER OF THE HEIGHTS OF AIR FOR ALL HIS SAVAGE VALOR WAS TROUBLED AT THE LEAPING WAVES AND THE TOSSING FOAM OF THESE MAD RAPIDS HE DID NOT UNDERSTAND THEM",
+      "sr": 16000,
+      "seconds": 10.45
+    },
+    {
+      "id": 19,
+      "file": "/work/data/clip_19.wav",
+      "ref": "AS HE FLEW HIS DOWN REACHING CLUTCHING TALONS WERE NOT HALF A YARD ABOVE THE FUGITIVE'S HEAD",
+      "sr": 16000,
+      "seconds": 5.81
+    }
+  ]
+}

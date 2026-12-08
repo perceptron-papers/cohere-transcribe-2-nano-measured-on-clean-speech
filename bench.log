@@ -1,0 +1,31 @@
+Loading weights:   0%|          | 0/937 [00:00<?, ?it/s]Loading weights:   8%|▊         | 79/937 [00:00<00:01, 760.44it/s]Loading weights:  17%|█▋        | 156/937 [00:00<00:01, 410.64it/s]Loading weights:  22%|██▏       | 206/937 [00:00<00:02, 362.32it/s]Loading weights:  26%|██▋       | 247/937 [00:00<00:02, 329.17it/s]Loading weights:  30%|███       | 285/937 [00:00<00:01, 327.36it/s]Loading weights:  34%|███▍      | 320/937 [00:00<00:01, 328.10it/s]Loading weights:  38%|███▊      | 355/937 [00:01<00:01, 306.97it/s]Loading weights:  41%|████▏     | 387/937 [00:01<00:01, 280.39it/s]Loading weights:  45%|████▍     | 421/937 [00:01<00:01, 293.73it/s]Loading weights:  49%|████▉     | 457/937 [00:01<00:01, 298.99it/s]Loading weights:  52%|█████▏    | 491/937 [00:01<00:01, 288.07it/s]Loading weights:  56%|█████▌    | 523/937 [00:01<00:01, 271.00it/s]Loading weights:  60%|█████▉    | 559/937 [00:01<00:01, 288.92it/s]Loading weights:  63%|██████▎   | 591/937 [00:01<00:01, 291.71it/s]Loading weights:  66%|██████▋   | 623/937 [00:01<00:01, 299.08it/s]Loading weights:  70%|██████▉   | 655/937 [00:02<00:00, 294.08it/s]Loading weights:  73%|███████▎  | 685/937 [00:02<00:00, 285.07it/s]Loading weights:  76%|███████▌  | 714/937 [00:02<00:00, 255.77it/s]Loading weights:  79%|███████▉  | 741/937 [00:02<00:00, 257.80it/s]Loading weights:  82%|████████▏ | 769/937 [00:02<00:00, 254.86it/s]Loading weights:  85%|████████▌ | 801/937 [00:02<00:00, 258.31it/s]Loading weights:  89%|████████▊ | 831/937 [00:02<00:00, 269.37it/s]Loading weights:  92%|█████████▏| 862/937 [00:02<00:00, 267.70it/s]Loading weights:  95%|█████████▍| 889/937 [00:03<00:00, 173.20it/s]Loading weights:  97%|█████████▋| 911/937 [00:03<00:00, 169.16it/s]Loading weights:  99%|█████████▉| 931/937 [00:03<00:00, 174.46it/s]Loading weights: 100%|██████████| 937/937 [00:03<00:00, 272.59it/s]
+model loaded in 4.6s
+clip 00   5.7s infer   0.97s WER 0.000 :: All about him was a tumult of bright and broken color, scattered in broad splashes.
+clip 01 16.57s infer   1.51s WER 0.073 :: The merganser had a crested head of iridescent green-black, a broad collar of lustrous white, black 
+clip 02  7.51s infer   0.72s WER 0.200 :: His feet were red. His long, narrow beak, with its saw-toothed edges and sharp-hooked tip, was brigh
+clip 03   7.6s infer   0.82s WER 0.000 :: But here he was at a terrible disadvantage as compared with the owls, hawks, and eagles. He had no r
+clip 04   7.5s infer    0.7s WER 0.000 :: But suddenly, straight and swift as a diving cormorant, he shot down into the torrent and disappeare
+clip 05   4.7s infer   0.51s WER 0.000 :: Once fairly a wing, however, he wheeled and made back hurriedly for his perch.
+clip 06  4.29s infer   0.46s WER 0.000 :: It might have seemed that a trout of this size was a fairly substantial meal.
+clip 07  14.3s infer   1.22s WER 0.000 :: But such was his keenness that even while the wide flukes of his engorged victim were still sticking
+clip 08  3.28s infer   0.39s WER 0.000 :: In despair, he hurled himself downward too soon.
+clip 09  4.04s infer   0.51s WER 0.083 :: The great hawk fouled hurriedly to retrieve his prey from the ground.
+clip 10  6.74s infer   0.67s WER 0.000 :: The cat growled softly, picked up the prize in her jaws, and trotted into the bushes to devour it.
+clip 11 10.06s infer   0.94s WER 0.000 :: In fact, he had just finished it. The last of the trout's tail had just vanished with a spasm down h
+clip 12  5.04s infer   0.52s WER 0.000 :: The hawk alighted on the dead branch and sat upright, motionless, as if surprised.
+clip 13  15.0s infer   1.29s WER 0.000 :: Like his unfortunate little cousin, the teal, he too had felt the fear of death smitten into his hea
+clip 14  4.67s infer   0.51s WER 0.000 :: The hawk sat upon the branch and watched his quarry swimming beneath the surface.
+clip 15  2.33s infer   0.33s WER 0.000 :: Almost instantly, he was forced to the top.
+clip 16  3.92s infer   0.49s WER 0.000 :: Straightway the hawk glided from his perch and darted after him.
+clip 17  3.66s infer   0.43s WER 0.000 :: But at this point in the rapids, it was impossible for him to stay down.
+clip 18 10.45s infer   0.91s WER 0.000 :: But this frequenter of the heights of air, for all his savage valor, was troubled at the leaping wav
+clip 19  5.81s infer   0.75s WER 0.118 :: As he flew, his down-reaching, clutching talons were not half a yard above the fugitive's head.
+OVERALL concatenated WER 0.0240 mean per-clip 0.0237
+total audio 143.2s infer 14.7s RTFx 9.77 (CPU, 4 vCPU)
+TIMESTAMPS failed: ImportError('\nalign_word_timestamps requires the torchaudio library but it was not found in your environment. Please install it and restart your\nruntime.\n')
+CLEAN VS VERBATIM {
+  "verbatim": "Yesterday it was, uh, 35 degrees in Barcelona, but today the temperature will go go down to minus, uh, 20 degrees.",
+  "clean": "Yesterday it was 35 degrees in Barcelona, but today the temperature will go down to minus 20 degrees."
+}
+LANG DETECT {"hyp": "Esto parece tener sentido, ya que en la Tierra no se percibe su movimiento, \u00bfcierto?"}
+wrote /work/results/results.json /work/results/results.md
